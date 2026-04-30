@@ -1,0 +1,26 @@
+# AWS
+boto3
+awscli
+python-dotenv
+
+# Preprocessing
+pandas
+numpy
+scikit-learn
+datasets
+
+# Fine-tuning & QLoRA
+torch
+transformers
+peft
+bitsandbytes
+accelerate
+trl
+
+# Inference
+llama-cpp-python
+
+#  API 
+flask
+flask-cors
+requests
