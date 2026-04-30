@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CISC 886 – Cloud Computing Project
 ## Cybersecurity Q&A Fine-Tuned LLM on AWS
 **Student NetID:** 20596351  
@@ -321,3 +322,6 @@ sudo systemctl start gradio-app
 - The EMR cluster was terminated after the preprocessing job completed (as shown in the Terminated screenshot).
 - The llama.cpp server runs on port 8000 and Gradio runs on port 7860, both opened in the security group.
 - No AWS credentials or `.pem` key files are included in this repository.
+=======
+# security-chatbot
+>>>>>>> 9c42a3f8c534b66a53fb47563f1c50a141551326
